@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body><!-- Main Container with Title and Subtitle -->
+<div style="text-align: center; color:darkcyan;">
+    <h1>John Doe Portfolio</h1>
+    <p>Professional Web Developer</p>
+</div>
+
+<!-- About Me Section -->
+<h2 style="color:darkcyan;">About Me</h2>
+<p>
+    Hello! I'm John, a web developer with about 1 year of experience...
+</p>
+
+<!-- Skills Section -->
+<h2 style="background-color: rgba(95, 158, 160, 0.589);">skils</h2>
+<ul>
+    <li style="list-style-type: square;"><a href="#" style="color: darkcyan;">HTML</a></li>
+    <li style="list-style-type: square;"><a href="#" style="color: darkcyan;">CSS</a></li>
+    <li style="list-style-type: square;"><a href="#" style="color: darkcyan;">JavaScript</a></li>
+    <li style="list-style-type: square;"><a href="#" style="color: darkcyan;">Bootstrap</a></li>
+    <li style="list-style-type: square;"><a href="#" style="color: darkcyan;">Angular</a></li>
+</ul>
+
+<!-- Experience Timeline Section -->
+<h2 style="color:rgba(1, 73, 1, 0.897);">Experience Timeline</h2>
+
+<!-- Experience Table -->
+<table border="1" cellspacing="0" cellpadding="8" style="width: 100%; border-collapse: collapse; ">
+    <caption>Professional Experience Overview </caption>
+    <thead>
+        <!-- Table Headers -->
+        <tr style="background-color: rgb(55, 101, 240); color: white;">
+            <th>Company</th>
+            <th>Logo</th>
+            <th>Role</th>
+            <th>Key Achievements</th>
+            <th>Dates</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- First Company Details (Rowspan for merging) -->
+        <tr>
+            <td rowspan="2">TechCorp Solutions</td>
+            <td style="height: 180px; width: 100px;" rowspan="2" align="center">
+                <img src="images/image3.jpg" alt="TechCorp Logo" width="85" style="border-radius: 50%;">
+            </td>
+            <td>Senior Full Stack Developer</td>
+            <td>
+                <ul>
+                    <li style="list-style-type: square;">Lead development of scalable applications</li>
+                    <li style="list-style-type: square;">Mentor junior developers and ensure code quality</li>
+                    <li style="list-style-type: square;">Architect scalable backend services</li>
+                </ul>
+            </td>
+            <td>Jan 2023 - Present</td>
+        </tr>
+
+        <!-- Second Role in Same Company -->
+        <tr>
+            <td>Full Stack Developer</td>
+            <td>
+                <ul>
+                    <li style="list-style-type: square;">Worked with backend and frontend technologies</li>
+                    <li style="list-style-type: square;">Enhanced performance and reliability</li>
+                </ul>
+            </td>
+            <td>2021 - 2023</td>
+        </tr>
+
+        <!-- Second Company -->
+        <tr>
+            <td>Digital Agency Pro</td>
+            <td align="center"><img src="images/image1.jpg" alt="TechCorp Logo" width="120"></td>
+            <td>Frontend Developer</td>
+            <td>
+                <ul>
+                    <li style="list-style-type: square;">Built user interfaces from mockups</li>
+                    <li style="list-style-type: square;">Coded responsive designs</li>
+                    <li style="list-style-type: square;">Collaborated with designers</li>
+                </ul>
+            </td>
+            <td>2019 - 2020</td>
+        </tr>
+
+        <!-- Third Company -->
+        <tr>
+            <td>Web Design Studio</td>
+            <td align="center"><img src="images/image4.jpg" alt="TechCorp Logo" width="100"></td>
+            <td>Junior Web Developer</td>
+            <td>
+                <ul>
+                    <li style="list-style-type: square;">Maintained existing websites</li>
+                    <li style="list-style-type: square;">Fixed bugs and implemented features</li>
+                    <li style="list-style-type: square;">Learned best practices</li>
+                </ul>
+            </td>
+            <td>2019 - 2020</td>
+        </tr>
+    </tbody>
+
+    <!-- Table Footer -->
+    <tfoot>
+        <tr>
+            <td colspan="5">Total Experience: 5+ years in web development</td>
+        </tr>
+    </tfoot>
+</table>
+
+<!-- Contact Section -->
+<h2 style="color:darkcyan;">Contact Me</h2>
+<p>Feel free to reach out using the form below. I'd love to hear from you!</p>
+
+<!-- Personal Information Form -->
+<fieldset style="width: 400px;">
+    <legend>Personal Information</legend>
+    <form action="#">
+        <label for="name" style="Display: inline-block;Width: 180px; margin-bottom: 10px;">First Name: *</label>
+        <input type="text" id="name" name="fname" required>
+
+        <label for="name" style="Display: inline-block;Width: 180px; margin-bottom: 10px;">Last Name: *</label>
+        <input type="text" id="name" name="fname" required>
+
+        <label for="mail" style="Display: inline-block;Width: 180px; margin-bottom: 10px;">Email Address: *</label>
+        <input type="email" id="mail" name="email" required>
+
+        <label for="num" style="Display: inline-block;Width: 180px; margin-bottom: 10px;">Phone Number:</label>
+        <input type="tel" id="num" name="num">
+
+        <label for="date" style="Display: inline-block;Width: 180px; margin-bottom: 10px;">Preferred Meeting Date:</label>
+        <input type="date" id="date" name="date">
+
+        <label for="time" style="Display: inline-block;Width: 180px; margin-bottom: 10px;">Best Time To Contact:</label>
+        <input type="time" id="time" name="time">
+    </form>
+</fieldset>
+
+<!-- Project Details Form -->
+<fieldset style="width: 400px; margin-top: 15px;">
+    <legend>Project Details</legend>
+    <form action="#">
+        <label for="name" style="Display: inline-block;Width: 200px; margin-bottom: 10px;">Project Type: *</label>
+        <input type="text" id="name" name="fname" required>
+
+        <label for="name" style="Display: inline-block;Width: 200px; margin-bottom: 10px;">Project Description: *</label>
+        <input type="text" id="name" name="fname" required>
+
+        <!-- Budget Options -->
+        <label for="budget" style="display:inline-block; margin-bottom: 10px; margin-top: 10px;">Budget Range</label>
+        <label style="display:block;"><input type="radio" name="budget"> Under $500</label>
+        <label style="display:block;"><input type="radio" name="budget"> $500 - $1000</label>
+        <label style="display:block;"><input type="radio" name="budget"> $1000 - $2500</label>
+        <label style="display:block;"><input type="radio" name="budget"> Over $2500</label>
+
+        <!-- Services Checkboxes -->
+        <label style="display:inline-block;width: 200px; margin-bottom: 10px; margin-top: 10px;">Services Required:</label>
+        <label style="display:block;"><input type="checkbox" name="Services"> UI/UX Design</label>
+        <label style="display:block;"><input type="checkbox" name="Services"> Frontend Development</label>
+        <label style="display:block;"><input type="checkbox" name="Services"> Backend Development</label>
+        <label style="display:block;"><input type="checkbox" name="Services"> Hosting & Deployment</label>
+        <label style="display:block;"><input type="checkbox" name="Services"> Maintenance & Support</label>
+
+        <!-- Source Dropdown -->
+        <label for="source" style="display:block; margin-bottom: 15px; margin-top: 15px;">How did you hear about me?</label>
+        <select id="source" name="source" style="margin-bottom:10px;">
+            <option value="select source">-- select source --</option>
+            <option value="linkedin">LinkedIn</option>
+            <option value="github">GitHub</option>
+            <option value="portfolio">Portfolio Website</option>
+            <option value="social_media">Social Media</option>
+            <option value="other">Other</option>
+        </select>
+    </form>
+</fieldset>
+
+<!-- Submit and Reset Buttons -->
+<button type="submit" style="margin-top: 20px; background-color:darkcyan ; color: white;">Send Message</button>
+<button type="reset" style="margin-top: 20px; background-color:brown ; color: white;">Clear Form</button>
+
+</body>
+</html>
